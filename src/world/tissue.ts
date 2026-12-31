@@ -76,7 +76,7 @@ export function createTissueMaterial() {
   const material = new THREE.MeshPhysicalMaterial({
     vertexColors: true, side: THREE.BackSide,
     map: colourMap(), bumpMap: bumpMap(), bumpScale: 1.6,
-    roughness: 0.34, clearcoat: isMobile ? 0 : 0.55, clearcoatRoughness: 0.18, // wet film
+    roughness: 0.34, clearcoat: 0, clearcoatRoughness: 0.18, // wet film
   });
   // Red glow at grazing angles, imitating light passing through soft tissue.
   material.onBeforeCompile = (shader) => {

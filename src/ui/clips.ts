@@ -28,8 +28,8 @@ export function load(name: string) {
 }
 
 export async function preload() {
+  for (const [category, list] of Object.entries(LINES)) void Promise.all(list.map((_, i) => load(`${category}-${i}`)));
   await Promise.all([0, 1, 2, 3].map((n) => load(`count-${n}`)));
-  for (const [category, list] of Object.entries(LINES)) await Promise.all(list.map((_, i) => load(`${category}-${i}`)));
 }
 
 export const playing = () => current !== null;

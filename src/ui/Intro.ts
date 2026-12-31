@@ -1,6 +1,6 @@
 import { load, play, stopClip } from './clips';
 import { music, sfx } from './sound';
-import { clipKey, comicLines, NINE, QUIPS, RIVALS } from './script';
+import { cast, clipKey, comicLines, NINE, QUIPS, RIVALS } from './script';
 export { RIVALS };
 import { DADS, MOMS, type Comeback, type Mom } from './characters';
 
@@ -82,6 +82,7 @@ export function runIntro(): Promise<string> {
       music('talk');
       select('Choose the mom', MOMS, async (her) => {
         mom = her;
+        cast.mom = her.name;
         // Fetch this character's lines up front, so none of them arrives late.
         await Promise.all(comicLines(mom).map(([who, text]) => load(clipKey(who, text))));
         const p = panel(`${dad.name} ♥ ${mom.name}`);

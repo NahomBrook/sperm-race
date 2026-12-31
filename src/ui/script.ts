@@ -1,4 +1,8 @@
 import { DADS, MOMS, type Mom } from './characters';
+import { DUO } from './duo';
+
+/** Whoever you picked: their voices narrate the race. */
+export const cast = { mom: 'Rosie' };
 
 export const RIVALS = ['Nova', 'Rico', 'Milo', 'Blaze'];
 export const QUIPS = ['Told you. Trust the tail.', 'I never doubted him. Much.', 'Is it too early to brag?'];
@@ -28,6 +32,8 @@ export function comicLines(mom: Mom) {
     add(mom.name, hers);
   }
   for (const s of [...DADS.map((d) => d.hello), ...QUIPS]) add('dad', s);
+  // Race lines: the first three of each group are hers, the rest are yours.
+  for (const list of Object.values(DUO)) list.forEach((text, i) => out.push([i < 3 ? mom.name : 'dad', text]));
   return out;
 }
 export const allLines = () => MOMS.flatMap(comicLines);

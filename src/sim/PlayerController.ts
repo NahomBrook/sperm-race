@@ -4,7 +4,7 @@ import type { Level } from '../core/difficulty';
 import { bounds, centreX, centreY } from '../world/course';
 import { createSpermGeometry, createSpermMaterial } from '../world/sperm';
 
-const ACCEL = 22;
+const ACCEL = 34;
 
 /** The player's sperm: thrust against viscous drag, so it glides and settles. */
 export function createPlayer(controls: Controls, level: Level) {
@@ -51,7 +51,7 @@ export function createPlayer(controls: Controls, level: Level) {
     const input = controls.read();
     vel.x += input.x * ACCEL * (1 + state.power * 0.08) * dt;
     vel.y += input.y * ACCEL * dt;
-    vel.multiplyScalar(Math.exp(-level.drag * dt));
+    vel.multiplyScalar(Math.exp(-level.drag * 1.35 * dt));
     pos.addScaledVector(vel, dt);
 
     state.boost = Math.max(0, state.boost - dt);

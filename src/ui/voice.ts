@@ -1,5 +1,7 @@
-import { LINES, type Category } from './lines';
+import { LINES } from './lines';
+import { DUO, type Category } from './duo';
 import { play, playing, stopClip } from './clips';
+import { cast, clipKey } from './script';
 
 export const audio = { muted: false };
 
@@ -16,17 +18,22 @@ export function createDirector() {
 
   return (category: Category, now: number, urgent = false) => {
     if (!urgent && (now < quietUntil || now - (lastUsed[category] ?? -99) < 14 || playing())) return;
-    const fresh = LINES[category].filter((l) => !recent.includes(l));
+    // Mostly the crowd's jokes; now and then your own two characters.
+    const crowd = (LINES as Record<string, string[]>)[category] ?? [];
+    const pool = crowd.length && Math.random() < 0.75 ? crowd : DUO[category];
+    const fresh = pool.filter((l) => !recent.includes(l));
     // If a category is used up, take the one heard longest ago.
     const line = fresh.length
       ? fresh[Math.floor(Math.random() * fresh.length)]
-      : [...LINES[category]].sort((a, b) => recent.indexOf(a) - recent.indexOf(b))[0];
+      : [...pool].sort((a, b) => recent.indexOf(a) - recent.indexOf(b))[0];
     recent = [...recent.filter((l) => l !== line), line].slice(-90);
     try { sessionStorage.setItem('said', JSON.stringify(recent)); } catch { /* optional */ }
     lastUsed[category] = now;
     quietUntil = now + 3.5 + Math.random() * 2;
     caption.textContent = line;
     setTimeout(() => { if (caption.textContent === line) caption.textContent = ''; }, 3500);
-    play(`${category}-${LINES[category].indexOf(line)}`, RATES[Math.floor(Math.random() * RATES.length)]);
+    const i = crowd.indexOf(line);
+    if (i >= 0) play(`${category}-${i}`, RATES[Math.floor(Math.random() * RATES.length)]);
+    else play(clipKey(DUO[category].indexOf(line) < 3 ? cast.mom : 'dad', line));
   };
 }

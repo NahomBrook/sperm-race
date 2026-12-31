@@ -4,6 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Sperm Race</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@700&display=swap" />
   <style>
     html, body { margin: 0; height: 100%; overflow: hidden; background: #2a0710; }
@@ -112,6 +114,11 @@
       #map { bottom: calc(56px + env(safe-area-inset-bottom)); width: 80vw; font-size: 12px; }
     }
     @media (max-height: 500px) { .strip > img { height: 48vh; } #help { display: none; } #menu { place-content: start center; } }
+    #duel { display: none; position: fixed; left: 50%; transform: translateX(-50%); bottom: 18%; text-align: center;
+            color: #fff; font: 900 20px system-ui; text-shadow: 0 2px 6px #000; white-space: nowrap; }
+    #duel p { margin: 0 0 8px; }
+    #duel button { font: inherit; color: #fff; background: #e0213f; border: 3px solid #fff; border-radius: 40px;
+                   padding: 14px 28px; cursor: pointer; touch-action: manipulation; user-select: none; }
   </style>
 </head>
 <body>
@@ -123,6 +130,7 @@
   <div id="count"></div>
   <div id="tip">🟡 ATP is good &nbsp; 🦠 Bacteria hurt</div>
   <div id="flash"></div>
+  <div id="duel"><p></p><button></button></div>
   <div id="map"><span class="left"></span><div class="track"></div></div>
   <button id="back">Change difficulty</button>
   <div id="menu">

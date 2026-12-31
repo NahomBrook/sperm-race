@@ -18,6 +18,7 @@ import { createDirector } from '../ui/voice';
 import { play } from '../ui/clips';
 import { intensity, music, sfx } from '../ui/sound';
 import { createHazards } from '../sim/Hazards';
+import { createDuel } from '../sim/Duel';
 import { createCameraRig } from '../fx/CameraRig';
 import { createTunnel } from './Tunnel';
 import { createMucus } from './mucus';
@@ -97,11 +98,20 @@ export function createTestScene(controls: Controls, level: Level): GameScene {
   const flash = document.querySelector<HTMLElement>('#flash')!;
   let lastBoost = 0;
   music('race');
+  let shake = 0;
+  const jolt = () => {
+    shake = 0.4;
+    sfx.hit();
+    flash.classList.remove('on');
+    void flash.offsetWidth;
+    flash.classList.add('on');
+  };
   const rival = RIVALS[Math.floor(Math.random() * RIVALS.length)];
   const count = document.querySelector<HTMLElement>('#count')!;
   let wait = 3.2, shown = '';
   const finish = () => {
     over = true;
+    duel.stop();
     const leader = population.eliteS.reduce((a, b) => Math.max(a, b), 0);
     const won = player.s >= COURSE_LENGTH && leader <= player.s;
     // If a rival got there first, cut to the egg.
@@ -114,7 +124,11 @@ export function createTestScene(controls: Controls, level: Level): GameScene {
   };
 
   const label = document.querySelector<HTMLElement>('#section')!;
+  const duel = createDuel(player, RIVALS, () => say('DUEL', performance.now() / 1000, true), jolt);
+  scene.add(duel.group);
+
   return {
+    blur: () => (over ? 0 : 0.035 + player.power * 0.025),
     scene,
     camera,
     update(dt, t) {
@@ -140,16 +154,17 @@ export function createTestScene(controls: Controls, level: Level): GameScene {
       boosters.update(dt, t, player, rivals.list);
       const notice = currents.update(dt, t, player, rivals.list);
       if (hazards.update(dt, t, player)) {
-        sfx.hit();
+        jolt();
         say('BACTERIA', t, true);
-        flash.classList.remove('on');
-        void flash.offsetWidth;
-        flash.classList.add('on');
       }
+      if (wait <= 0) duel.update(dt, t);
       if (player.boost > lastBoost + 0.3) sfx.atp();
       lastBoost = player.boost;
       intensity(Math.min(1, player.s / 950));
       follow(dt, player);
+      shake *= Math.exp(-7 * dt);
+      camera.position.x += (Math.random() - 0.5) * shake;
+      camera.position.y += (Math.random() - 0.5) * shake;
       speedLines.update(dt, camera, player.power);
       dust.update(dt);
       dust.points.position.copy(camera.position);

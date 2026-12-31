@@ -14,8 +14,10 @@ import type { Level } from '../core/difficulty';
 import { createRaceMap } from '../ui/RaceMap';
 import { RIVALS, showEnding } from '../ui/Intro';
 import { createRaceEvents } from '../sim/RaceEvents';
-import { audio, createDirector } from '../ui/voice';
+import { createDirector } from '../ui/voice';
 import { play } from '../ui/clips';
+import { intensity, music, sfx } from '../ui/sound';
+import { createHazards } from '../sim/Hazards';
 import { createCameraRig } from '../fx/CameraRig';
 import { createTunnel } from './Tunnel';
 import { createMucus } from './mucus';
@@ -88,7 +90,13 @@ export function createTestScene(controls: Controls, level: Level): GameScene {
   scene.add(egg.group);
   const map = createRaceMap();
   let over = false;
-  const events = createRaceEvents(createDirector());
+  const say = createDirector();
+  const events = createRaceEvents(say);
+  const hazards = createHazards(level);
+  scene.add(hazards.group);
+  const flash = document.querySelector<HTMLElement>('#flash')!;
+  let lastBoost = 0;
+  music('race');
   const rival = RIVALS[Math.floor(Math.random() * RIVALS.length)];
   const count = document.querySelector<HTMLElement>('#count')!;
   let wait = 3.2, shown = '';
@@ -118,7 +126,7 @@ export function createTestScene(controls: Controls, level: Level): GameScene {
         const word = wait > 3 ? '' : wait > 0 ? String(Math.ceil(wait)) : wait > -1 ? 'GO!' : '';
         if (word !== shown) {
           count.textContent = shown = word;
-          if (word && !audio.muted) play(`count-${word === 'GO!' ? 0 : word}`);
+          if (word) play(`count-${word === 'GO!' ? 0 : word}`);
         }
         if (wait > 0) dt = 0;
       }
@@ -131,6 +139,16 @@ export function createTestScene(controls: Controls, level: Level): GameScene {
       far.update(t, player.s, population.rank);
       boosters.update(dt, t, player, rivals.list);
       const notice = currents.update(dt, t, player, rivals.list);
+      if (hazards.update(dt, t, player)) {
+        sfx.hit();
+        say('BACTERIA', t, true);
+        flash.classList.remove('on');
+        void flash.offsetWidth;
+        flash.classList.add('on');
+      }
+      if (player.boost > lastBoost + 0.3) sfx.atp();
+      lastBoost = player.boost;
+      intensity(Math.min(1, player.s / 950));
       follow(dt, player);
       speedLines.update(dt, camera, player.power);
       dust.update(dt);

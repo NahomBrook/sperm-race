@@ -1,26 +1,27 @@
-import { hush, speak } from './voice';
+import { load, play, stopClip } from './clips';
+import { music, sfx } from './sound';
+import { clipKey, comicLines, NINE, QUIPS, RIVALS } from './script';
+export { RIVALS };
 import { DADS, MOMS, type Comeback, type Mom } from './characters';
 
 let mom = MOMS[0], dad = DADS[0];
-let skip = false, rivalName = 'Rico';
+let rivalName = 'Rico';
 const el = (tag: string, text = '', className = '') => Object.assign(document.createElement(tag), { textContent: text, className });
 const image = (src: string, alt: string) => Object.assign(document.createElement('img'), { src, alt });
 const low = (name: string) => name.toLowerCase();
 const button = (text: string, click: () => void) => Object.assign(el('button', text), { onclick: click });
 const pick = (s: string) => { const a = s.split('|'); return a[Math.floor(Math.random() * a.length)]; };
 const fill = (s: string) => s.replace(/\{you\}/g, dad.name).replace(/\{r\}/g, rivalName);
-const pause = (ms = 700) => new Promise((r) => setTimeout(r, skip ? 0 : ms));
+const pause = (ms = 700) => new Promise((r) => setTimeout(r, ms));
 
 /** A comic page: her picture, speech bubbles with faces, and your comebacks. */
 function panel(title: string) {
   const root = document.querySelector<HTMLElement>('#intro')!;
   const strip = el('div', '', 'strip'), bubbles = el('div', '', 'bubbles'), choices = el('div', '', 'choices');
   const photo = image(`/moms/${low(mom.name)}.jpg`, mom.name);
-  const skipper = button('Skip ▸▸', () => { skip = true; hush(); });
-  skip = false;
   strip.append(photo, bubbles);
   root.style.display = 'flex';
-  root.replaceChildren(el('h1', title), strip, choices, skipper);
+  root.replaceChildren(el('h1', title), strip, choices);
   const add = (node: HTMLElement) => {
     bubbles.append(node);
     while (bubbles.childElementCount > 3) bubbles.firstElementChild!.remove();
@@ -33,20 +34,22 @@ function panel(title: string) {
   const her = async (line: string, wait = 600) => {
     const text = fill(pick(line));
     talk(mom.name, text, false);
-    if (!skip) await speak(text, true, mom.pitch);
+    sfx.pop();
+    await play(clipKey(mom.name, text));
     await pause(wait);
   };
   const me = async (text: string) => {
     talk(dad.name, text, true);
-    if (!skip) await speak(text, false, dad.pitch);
+    sfx.pop();
+    await play(clipKey('dad', text), dad.pitch > 1 ? 1.08 : 0.4 + dad.pitch * 0.6);
     await pause(300);
   };
   const reply = async (options: Comeback[]) => {
-    skip = false;
     const [mine, answer] = await new Promise<Comeback>((done) =>
       choices.replaceChildren(...options.map((o) => button(o[0], () => done(o)))));
     choices.replaceChildren();
     await me(mine);
+    sfx.wink();
     await her(answer);
   };
   const boom = async (text: string) => {
@@ -56,7 +59,7 @@ function panel(title: string) {
     photo.classList.add('zoom');
     await pause(1300);
   };
-  return { root, photo, choices, skipper, her, me, reply, boom };
+  return { root, photo, choices, her, me, reply, boom };
 }
 
 /** Pick who you are, then who you are trying to impress. */
@@ -76,8 +79,11 @@ export function runIntro(): Promise<string> {
     select('Who are you?', DADS, (him) => {
       dad = him;
       document.documentElement.style.setProperty('--me', `url(/faces/${low(him.name)}.jpg)`);
+      music('talk');
       select('Choose the mom', MOMS, async (her) => {
         mom = her;
+        // Fetch this character's lines up front, so none of them arrives late.
+        await Promise.all(comicLines(mom).map(([who, text]) => load(clipKey(who, text))));
         const p = panel(`${dad.name} ♥ ${mom.name}`);
         await p.me(dad.hello);
         await p.her(mom.hello);
@@ -87,9 +93,9 @@ export function runIntro(): Promise<string> {
         await p.her(mom.tease, 900);
         await p.reply(mom.banter);
         await p.her(mom.close);
-        p.skipper.remove();
+        
         p.choices.replaceChildren(button('Let the thing happen 😏', () => {
-          hush();
+          stopClip();
           root.replaceChildren(el('h1', 'The lights dim…'), el('p', 'A door closes. 200,000,000 swimmers report for duty.'));
           setTimeout(() => { root.style.display = 'none'; done(mom.name); }, 2500);
         }));
@@ -98,18 +104,21 @@ export function runIntro(): Promise<string> {
   });
 }
 
-export const RIVALS = ['Nova', 'Rico', 'Milo', 'Blaze'];
 
 export async function showEnding(won: boolean, rank: number, rival: string) {
-  hush();
+  stopClip();
   rivalName = rival;
+  music('talk');
+  await Promise.all(comicLines(mom).map(([who, text]) => load(clipKey(who, text))));
   const p = panel(won ? 'FERTILIZATION ACHIEVED' : 'Meanwhile… 💔');
   if (won) {
+    sfx.tada();
     await p.boom('🏆 EGG REACHED!');
     for (const line of mom.wow.split('|')) await p.her(line, 900);
-    await p.me(pick('Told you. Trust the tail.|I never doubted him. Much.|Is it too early to brag?'));
-    await p.her('Now… about nine months from here…', 1500);
+    await p.me(pick(QUIPS.join('|')));
+    await p.her(NINE, 1500);
     p.photo.src = `/moms/${low(mom.name)}-bump.jpg`;
+    sfx.tada();
     await p.boom('TA-DAAAA! 🍼');
     await p.her(mom.reveal);
     await p.her(mom.win);
@@ -118,12 +127,13 @@ export async function showEnding(won: boolean, rank: number, rival: string) {
     await p.boom(`💥 ${rival.toUpperCase()} WINS!`);
     for (const line of mom.loss.split('|')) await p.her(line, 900);
     await p.reply(mom.excuse);
+    sfx.womp();
     await p.boom('WOMP. WOMP. 🎺');
     await p.her(mom.bye);
   }
-  p.skipper.remove();
+  
   p.choices.replaceChildren(
     el('p', won ? `Result: #1 of 200,000,000. ${rival} is devastated.` : `Result: #${rank.toLocaleString('en-US')}. Winner: ${rival}.`),
-    button(won ? 'Play again' : 'Race again', () => { hush(); location.reload(); }),
+    button(won ? 'Play again' : 'Race again', () => { stopClip(); location.reload(); }),
   );
 }

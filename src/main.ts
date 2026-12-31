@@ -3,8 +3,8 @@ import { LEVELS, type LevelId } from './core/difficulty';
 import { createTestScene } from './world/TestScene';
 import { createControls } from './ui/Controls';
 import { runIntro } from './ui/Intro';
-import { audio, hush } from './ui/voice';
-import { preload } from './ui/clips';
+import { audio } from './ui/voice';
+import { master, preload } from './ui/clips';
 
 void preload(); // fetch race voices while the player is in the menus
 
@@ -17,8 +17,8 @@ back.onclick = () => location.reload();
 const mute = document.querySelector<HTMLButtonElement>('#mute')!;
 mute.onclick = () => {
   audio.muted = !audio.muted;
-  if (audio.muted) hush();
-  mute.textContent = audio.muted ? '🔇 Voices off' : '🔊 Voices on';
+  master.gain.value = audio.muted ? 0 : 1;
+  mute.textContent = audio.muted ? '🔇 Sound off' : '🔊 Sound on';
 };
 runIntro().then((mom) => {
   menu.querySelector('p')!.textContent = `Get your swimmer to the egg first. ${mom} is waiting.`;
@@ -29,6 +29,7 @@ menu.querySelectorAll<HTMLButtonElement>('button').forEach((button) => {
   button.onclick = () => {
     menu.style.display = 'none';
     back.style.display = 'block';
+    document.querySelector('#tip')!.classList.add('show');
     const level = LEVELS[button.dataset.level as LevelId];
     new Engine(canvas, createTestScene(createControls(canvas), level), fps).start();
   };

@@ -1,0 +1,1972 @@
+[
+ {
+  "file": "START-0",
+  "speaker": "race0",
+  "text": "And they’re off!"
+ },
+ {
+  "file": "START-1",
+  "speaker": "race1",
+  "text": "Swim like rent is due!"
+ },
+ {
+  "file": "START-2",
+  "speaker": "race2",
+  "text": "This is not a drill!"
+ },
+ {
+  "file": "START-3",
+  "speaker": "race3",
+  "text": "Two hundred million idiots, one egg!"
+ },
+ {
+  "file": "START-4",
+  "speaker": "race4",
+  "text": "Go, go, go!"
+ },
+ {
+  "file": "START-5",
+  "speaker": "race5",
+  "text": "Nobody be weird about this!"
+ },
+ {
+  "file": "START-6",
+  "speaker": "race6",
+  "text": "May the least confused swimmer win!"
+ },
+ {
+  "file": "OVERTAKE-0",
+  "speaker": "race7",
+  "text": "Oh, look at him!"
+ },
+ {
+  "file": "OVERTAKE-1",
+  "speaker": "race0",
+  "text": "That was clean!"
+ },
+ {
+  "file": "OVERTAKE-2",
+  "speaker": "race1",
+  "text": "Bro just sent it!"
+ },
+ {
+  "file": "OVERTAKE-3",
+  "speaker": "race2",
+  "text": "Excuse you!"
+ },
+ {
+  "file": "OVERTAKE-4",
+  "speaker": "race3",
+  "text": "He passed a whole postcode!"
+ },
+ {
+  "file": "OVERTAKE-5",
+  "speaker": "race4",
+  "text": "Who let him cook?"
+ },
+ {
+  "file": "OVERTAKE-6",
+  "speaker": "race5",
+  "text": "Zoom zoom, little man!"
+ },
+ {
+  "file": "OVERTAKE-7",
+  "speaker": "race6",
+  "text": "That guy’s gonna need therapy."
+ },
+ {
+  "file": "OVERTAKEN-0",
+  "speaker": "race7",
+  "text": "He got you!"
+ },
+ {
+  "file": "OVERTAKEN-1",
+  "speaker": "race0",
+  "text": "You just got cooked."
+ },
+ {
+  "file": "OVERTAKEN-2",
+  "speaker": "race1",
+  "text": "Haha, bye!"
+ },
+ {
+  "file": "OVERTAKEN-3",
+  "speaker": "race2",
+  "text": "That was personal."
+ },
+ {
+  "file": "OVERTAKEN-4",
+  "speaker": "race3",
+  "text": "He didn’t even hesitate."
+ },
+ {
+  "file": "OVERTAKEN-5",
+  "speaker": "race4",
+  "text": "Are you letting that slide?"
+ },
+ {
+  "file": "OVERTAKEN-6",
+  "speaker": "race5",
+  "text": "Passed like a slow bus."
+ },
+ {
+  "file": "OVERTAKEN-7",
+  "speaker": "race6",
+  "text": "He waved at you. I saw it."
+ },
+ {
+  "file": "LEADING-0",
+  "speaker": "race7",
+  "text": "He’s in first!"
+ },
+ {
+  "file": "LEADING-1",
+  "speaker": "race0",
+  "text": "The chosen one!"
+ },
+ {
+  "file": "LEADING-2",
+  "speaker": "race1",
+  "text": "Don’t get comfortable."
+ },
+ {
+  "file": "LEADING-3",
+  "speaker": "race2",
+  "text": "Main character behaviour."
+ },
+ {
+  "file": "LEADING-4",
+  "speaker": "race3",
+  "text": "Everybody hates you right now."
+ },
+ {
+  "file": "LEADING-5",
+  "speaker": "race4",
+  "text": "Is this legal?"
+ },
+ {
+  "file": "LEADING-6",
+  "speaker": "race5",
+  "text": "Look back. Actually, don’t."
+ },
+ {
+  "file": "FALLING-0",
+  "speaker": "race6",
+  "text": "Bro, wake up!"
+ },
+ {
+  "file": "FALLING-1",
+  "speaker": "race7",
+  "text": "Are you sightseeing?"
+ },
+ {
+  "file": "FALLING-2",
+  "speaker": "race0",
+  "text": "The egg is not coming to you."
+ },
+ {
+  "file": "FALLING-3",
+  "speaker": "race1",
+  "text": "You’re selling!"
+ },
+ {
+  "file": "FALLING-4",
+  "speaker": "race2",
+  "text": "My grandma swims faster, and she’s a cell too."
+ },
+ {
+  "file": "FALLING-5",
+  "speaker": "race3",
+  "text": "We’re finished."
+ },
+ {
+  "file": "FALLING-6",
+  "speaker": "race4",
+  "text": "Is your tail on strike?"
+ },
+ {
+  "file": "FALLING-7",
+  "speaker": "race5",
+  "text": "Did you stop for lunch?"
+ },
+ {
+  "file": "FOURTH-0",
+  "speaker": "race6",
+  "text": "So close to the podium!"
+ },
+ {
+  "file": "FOURTH-1",
+  "speaker": "race7",
+  "text": "Three clowns ahead of you. Fix it."
+ },
+ {
+  "file": "FOURTH-2",
+  "speaker": "race0",
+  "text": "Top five and sweating!"
+ },
+ {
+  "file": "FOURTH-3",
+  "speaker": "race1",
+  "text": "Nobody remembers number four."
+ },
+ {
+  "file": "FOURTH-4",
+  "speaker": "race2",
+  "text": "I can smell the egg from here!"
+ },
+ {
+  "file": "FOURTH-5",
+  "speaker": "race3",
+  "text": "One good boost, that’s all!"
+ },
+ {
+  "file": "FOURTH-6",
+  "speaker": "race4",
+  "text": "Don’t fumble now!"
+ },
+ {
+  "file": "ATP-0",
+  "speaker": "race5",
+  "text": "Boost!"
+ },
+ {
+  "file": "ATP-1",
+  "speaker": "race6",
+  "text": "He got the juice!"
+ },
+ {
+  "file": "ATP-2",
+  "speaker": "race7",
+  "text": "Mitochondria have entered the chat!"
+ },
+ {
+  "file": "ATP-3",
+  "speaker": "race0",
+  "text": "Oh, he’s caffeinated!"
+ },
+ {
+  "file": "ATP-4",
+  "speaker": "race1",
+  "text": "That snack changed everything."
+ },
+ {
+  "file": "ATP-5",
+  "speaker": "race2",
+  "text": "Powerhouse of the cell, baby!"
+ },
+ {
+  "file": "ATP-6",
+  "speaker": "race3",
+  "text": "Now he’s cooking!"
+ },
+ {
+  "file": "ATP-7",
+  "speaker": "race4",
+  "text": "I want what he’s having."
+ },
+ {
+  "file": "MISSED-0",
+  "speaker": "race5",
+  "text": "You missed it!"
+ },
+ {
+  "file": "MISSED-1",
+  "speaker": "race6",
+  "text": "It was right there!"
+ },
+ {
+  "file": "MISSED-2",
+  "speaker": "race7",
+  "text": "Do you have eyes? Wait. You don’t."
+ },
+ {
+  "file": "MISSED-3",
+  "speaker": "race0",
+  "text": "Free energy, and you said no thanks."
+ },
+ {
+  "file": "MISSED-4",
+  "speaker": "race1",
+  "text": "That ATP had a family."
+ },
+ {
+  "file": "MISSED-5",
+  "speaker": "race2",
+  "text": "Butterfingers! No fingers!"
+ },
+ {
+  "file": "MISSED-6",
+  "speaker": "race3",
+  "text": "Painful. Truly painful."
+ },
+ {
+  "file": "CURRENT-0",
+  "speaker": "race4",
+  "text": "Whoa, the floor is moving!"
+ },
+ {
+  "file": "CURRENT-1",
+  "speaker": "race5",
+  "text": "Surf’s up!"
+ },
+ {
+  "file": "CURRENT-2",
+  "speaker": "race6",
+  "text": "Who turned on the washing machine?"
+ },
+ {
+  "file": "CURRENT-3",
+  "speaker": "race7",
+  "text": "Hold on to your flagellum!"
+ },
+ {
+  "file": "CURRENT-4",
+  "speaker": "race0",
+  "text": "This current has no manners."
+ },
+ {
+  "file": "CURRENT-5",
+  "speaker": "race1",
+  "text": "Ride it like you stole it!"
+ },
+ {
+  "file": "CURRENT-6",
+  "speaker": "race2",
+  "text": "I did not consent to this breeze."
+ },
+ {
+  "file": "NEAR_MISS-0",
+  "speaker": "race3",
+  "text": "Watch the wall!"
+ },
+ {
+  "file": "NEAR_MISS-1",
+  "speaker": "race4",
+  "text": "Traffic violation!"
+ },
+ {
+  "file": "NEAR_MISS-2",
+  "speaker": "race5",
+  "text": "Ow, my membrane!"
+ },
+ {
+  "file": "NEAR_MISS-3",
+  "speaker": "race6",
+  "text": "Who taught you to swim?"
+ },
+ {
+  "file": "NEAR_MISS-4",
+  "speaker": "race7",
+  "text": "Sorry! Not sorry!"
+ },
+ {
+  "file": "NEAR_MISS-5",
+  "speaker": "race0",
+  "text": "That’s coming out of your insurance."
+ },
+ {
+  "file": "NEAR_MISS-6",
+  "speaker": "race1",
+  "text": "Easy, bumper cars!"
+ },
+ {
+  "file": "FINAL-0",
+  "speaker": "race2",
+  "text": "Final stretch!"
+ },
+ {
+  "file": "FINAL-1",
+  "speaker": "race3",
+  "text": "Everything you’ve done led to this."
+ },
+ {
+  "file": "FINAL-2",
+  "speaker": "race4",
+  "text": "No pressure. All the pressure."
+ },
+ {
+  "file": "FINAL-3",
+  "speaker": "race5",
+  "text": "Lock in!"
+ },
+ {
+  "file": "FINAL-4",
+  "speaker": "race6",
+  "text": "This is where legends get made."
+ },
+ {
+  "file": "FINAL-5",
+  "speaker": "race7",
+  "text": "I’m too nervous to watch."
+ },
+ {
+  "file": "FINAL-6",
+  "speaker": "race0",
+  "text": "Empty the tank!"
+ },
+ {
+  "file": "NEAR_EGG-0",
+  "speaker": "race1",
+  "text": "The egg is right there!"
+ },
+ {
+  "file": "NEAR_EGG-1",
+  "speaker": "race2",
+  "text": "She’s huge in person!"
+ },
+ {
+  "file": "NEAR_EGG-2",
+  "speaker": "race3",
+  "text": "Knock politely!"
+ },
+ {
+  "file": "NEAR_EGG-3",
+  "speaker": "race4",
+  "text": "Do not throw!"
+ },
+ {
+  "file": "NEAR_EGG-4",
+  "speaker": "race5",
+  "text": "I can see my future from here!"
+ },
+ {
+  "file": "NEAR_EGG-5",
+  "speaker": "race6",
+  "text": "Somebody hold my tail."
+ },
+ {
+  "file": "NEAR_EGG-6",
+  "speaker": "race7",
+  "text": "Seconds away!"
+ },
+ {
+  "file": "PHOTO-0",
+  "speaker": "race0",
+  "text": "Neck and neck! Do we have necks?"
+ },
+ {
+  "file": "PHOTO-1",
+  "speaker": "race1",
+  "text": "It’s a photo finish!"
+ },
+ {
+  "file": "PHOTO-2",
+  "speaker": "race2",
+  "text": "One of you is about to cry."
+ },
+ {
+  "file": "PHOTO-3",
+  "speaker": "race3",
+  "text": "Lean into it!"
+ },
+ {
+  "file": "PHOTO-4",
+  "speaker": "race4",
+  "text": "This is closer than my last divorce."
+ },
+ {
+  "file": "PHOTO-5",
+  "speaker": "race5",
+  "text": "I can’t breathe!"
+ },
+ {
+  "file": "PHOTO-6",
+  "speaker": "race6",
+  "text": "Nose first! Find a nose!"
+ },
+ {
+  "file": "BACTERIA-0",
+  "speaker": "race7",
+  "text": "Germ on the road!"
+ },
+ {
+  "file": "BACTERIA-1",
+  "speaker": "race0",
+  "text": "Somebody wash this place!"
+ },
+ {
+  "file": "BACTERIA-2",
+  "speaker": "race1",
+  "text": "That one is contagious!"
+ },
+ {
+  "file": "BACTERIA-3",
+  "speaker": "race2",
+  "text": "Ew, ew, ew!"
+ },
+ {
+  "file": "BACTERIA-4",
+  "speaker": "race3",
+  "text": "You hugged the nasty one!"
+ },
+ {
+  "file": "BACTERIA-5",
+  "speaker": "race4",
+  "text": "Somebody call a doctor!"
+ },
+ {
+  "file": "BACTERIA-6",
+  "speaker": "race5",
+  "text": "That bacteria had no manners!"
+ },
+ {
+  "file": "BACTERIA-7",
+  "speaker": "race6",
+  "text": "Antibiotics, please!"
+ },
+ {
+  "file": "AMBIENT-0",
+  "speaker": "race7",
+  "text": "You’re listening to Womb F M."
+ },
+ {
+  "file": "AMBIENT-1",
+  "speaker": "race0",
+  "text": "I took a wrong turn at the cervix."
+ },
+ {
+  "file": "AMBIENT-2",
+  "speaker": "race1",
+  "text": "Is it warm in here or is it me?"
+ },
+ {
+  "file": "AMBIENT-3",
+  "speaker": "race2",
+  "text": "My momma said I’d be somebody. Literally."
+ },
+ {
+  "file": "AMBIENT-4",
+  "speaker": "race3",
+  "text": "Has anyone seen my other half?"
+ },
+ {
+  "file": "AMBIENT-5",
+  "speaker": "race4",
+  "text": "I have no brain and I’m still stressed."
+ },
+ {
+  "file": "AMBIENT-6",
+  "speaker": "race5",
+  "text": "Traffic is terrible today."
+ },
+ {
+  "file": "AMBIENT-7",
+  "speaker": "race6",
+  "text": "Does this tail make me look fast?"
+ },
+ {
+  "file": "AMBIENT-8",
+  "speaker": "race7",
+  "text": "I was told there would be snacks."
+ },
+ {
+  "file": "AMBIENT-9",
+  "speaker": "race0",
+  "text": "Twenty three chromosomes and nowhere to put them."
+ },
+ {
+  "file": "AMBIENT-10",
+  "speaker": "race1",
+  "text": "I’m just here for the exercise."
+ },
+ {
+  "file": "AMBIENT-11",
+  "speaker": "race2",
+  "text": "If I win, I’m naming myself Gerald."
+ },
+ {
+  "file": "AMBIENT-12",
+  "speaker": "race3",
+  "text": "Stop touching me, Kevin."
+ },
+ {
+  "file": "AMBIENT-13",
+  "speaker": "race4",
+  "text": "I peaked in the epididymis."
+ },
+ {
+  "file": "AMBIENT-14",
+  "speaker": "race5",
+  "text": "Somebody’s crying back here."
+ },
+ {
+  "file": "AMBIENT-15",
+  "speaker": "race6",
+  "text": "Try Mito Max. Side effects include winning."
+ },
+ {
+  "file": "AMBIENT-16",
+  "speaker": "race7",
+  "text": "This tunnel needs better signage."
+ },
+ {
+  "file": "AMBIENT-17",
+  "speaker": "race0",
+  "text": "I could have been a skin cell. Easy life."
+ },
+ {
+  "file": "AMBIENT-18",
+  "speaker": "race1",
+  "text": "Are we there yet?"
+ },
+ {
+  "file": "AMBIENT-19",
+  "speaker": "race2",
+  "text": "Left! No, your other left!"
+ },
+ {
+  "file": "AMBIENT-20",
+  "speaker": "race3",
+  "text": "I practised for seventy days for this."
+ },
+ {
+  "file": "AMBIENT-21",
+  "speaker": "race4",
+  "text": "Sir, this is a fallopian tube."
+ },
+ {
+  "file": "AMBIENT-22",
+  "speaker": "race5",
+  "text": "I’m not lost, I’m exploring."
+ },
+ {
+  "file": "AMBIENT-23",
+  "speaker": "race6",
+  "text": "Whoever wins, call me."
+ },
+ {
+  "file": "AMBIENT-24",
+  "speaker": "race7",
+  "text": "I’ve got a bad feeling about this."
+ },
+ {
+  "file": "AMBIENT-25",
+  "speaker": "race0",
+  "text": "Police report: one sperm doing ninety in a sixty."
+ },
+ {
+  "file": "AMBIENT-26",
+  "speaker": "race1",
+  "text": "Lovely folds. Very spacious."
+ },
+ {
+  "file": "AMBIENT-27",
+  "speaker": "race2",
+  "text": "I left the stove on."
+ },
+ {
+  "file": "AMBIENT-28",
+  "speaker": "race3",
+  "text": "Group project energy. Nobody’s helping."
+ },
+ {
+  "file": "AMBIENT-29",
+  "speaker": "race4",
+  "text": "Tell my story."
+ },
+ {
+  "file": "count-0",
+  "speaker": "race0",
+  "text": "Go!"
+ },
+ {
+  "file": "count-1",
+  "speaker": "race0",
+  "text": "One!"
+ },
+ {
+  "file": "count-2",
+  "speaker": "race0",
+  "text": "Two!"
+ },
+ {
+  "file": "count-3",
+  "speaker": "race0",
+  "text": "Three!"
+ },
+ {
+  "file": "c-1idrev7",
+  "speaker": "Rosie",
+  "text": "Well, hello, Leo. I read one book about you. Chapter one says: trouble."
+ },
+ {
+  "file": "c-eclhze",
+  "speaker": "Rosie",
+  "text": "Well, hello, Marcus. I read one book about you. Chapter one says: trouble."
+ },
+ {
+  "file": "c-15ynjsj",
+  "speaker": "Rosie",
+  "text": "Well, hello, Diego. I read one book about you. Chapter one says: trouble."
+ },
+ {
+  "file": "c-1ja5o0m",
+  "speaker": "Rosie",
+  "text": "Well, hello, Kenji. I read one book about you. Chapter one says: trouble."
+ },
+ {
+  "file": "c-ptm2x8",
+  "speaker": "Rosie",
+  "text": "Well, hello, Arman. I read one book about you. Chapter one says: trouble."
+ },
+ {
+  "file": "c-1q2ondl",
+  "speaker": "Rosie",
+  "text": "Pop quiz. What’s a nappy?"
+ },
+ {
+  "file": "c-18fuhiz",
+  "speaker": "Rosie",
+  "text": "I’ve bookmarked page two hundred million. That’s your competition."
+ },
+ {
+  "file": "c-1u8519y",
+  "speaker": "Rosie",
+  "text": "The library has a waiting list shorter than this race."
+ },
+ {
+  "file": "c-j55qzt",
+  "speaker": "Rosie",
+  "text": "Send your best swimmer. Overdue ones get fined."
+ },
+ {
+  "file": "c-gxrccm",
+  "speaker": "Rosie",
+  "text": "Plot twist!"
+ },
+ {
+  "file": "c-1eukrmk",
+  "speaker": "Rosie",
+  "text": "I did not see that chapter coming."
+ },
+ {
+  "file": "c-ri2f2t",
+  "speaker": "Rosie",
+  "text": "I have to rewrite the ending."
+ },
+ {
+  "file": "c-5bod2r",
+  "speaker": "Rosie",
+  "text": "So. I wrote a sequel."
+ },
+ {
+  "file": "c-1vu624s",
+  "speaker": "Rosie",
+  "text": "Turn the page, Leo."
+ },
+ {
+  "file": "c-zdmbff",
+  "speaker": "Rosie",
+  "text": "Turn the page, Marcus."
+ },
+ {
+  "file": "c-18bqfpk",
+  "speaker": "Rosie",
+  "text": "Turn the page, Diego."
+ },
+ {
+  "file": "c-16gdatl",
+  "speaker": "Rosie",
+  "text": "Turn the page, Kenji."
+ },
+ {
+  "file": "c-b8xpyb",
+  "speaker": "Rosie",
+  "text": "Turn the page, Arman."
+ },
+ {
+  "file": "c-c2gu2l",
+  "speaker": "Rosie",
+  "text": "Daddy does the night feeds. I highlighted it."
+ },
+ {
+  "file": "c-12rnp9f",
+  "speaker": "Rosie",
+  "text": "I’ve ordered eleven parenting books. You’re reading all of them."
+ },
+ {
+  "file": "c-1ad4agx",
+  "speaker": "Rosie",
+  "text": "Nova won. I’m adding him to chapter one."
+ },
+ {
+  "file": "c-1956krg",
+  "speaker": "Rosie",
+  "text": "Rico won. I’m adding him to chapter one."
+ },
+ {
+  "file": "c-jt6vno",
+  "speaker": "Rosie",
+  "text": "Milo won. I’m adding him to chapter one."
+ },
+ {
+  "file": "c-u74zv1",
+  "speaker": "Rosie",
+  "text": "Blaze won. I’m adding him to chapter one."
+ },
+ {
+  "file": "c-1p47k0l",
+  "speaker": "Rosie",
+  "text": "I’ve seen better endings in a phone manual."
+ },
+ {
+  "file": "c-18q96c2",
+  "speaker": "Rosie",
+  "text": "Leo, your story was a very short story."
+ },
+ {
+  "file": "c-1ct4nid",
+  "speaker": "Rosie",
+  "text": "Marcus, your story was a very short story."
+ },
+ {
+  "file": "c-1z6s66",
+  "speaker": "Rosie",
+  "text": "Diego, your story was a very short story."
+ },
+ {
+  "file": "c-1h6q0wd",
+  "speaker": "Rosie",
+  "text": "Kenji, your story was a very short story."
+ },
+ {
+  "file": "c-18l8yrj",
+  "speaker": "Rosie",
+  "text": "Arman, your story was a very short story."
+ },
+ {
+  "file": "c-c36lxi",
+  "speaker": "Rosie",
+  "text": "Come back for the second edition."
+ },
+ {
+  "file": "c-1p47q4",
+  "speaker": "Rosie",
+  "text": "Try again. I’ll renew your loan."
+ },
+ {
+  "file": "c-15be6vh",
+  "speaker": "Rosie",
+  "text": "Now… about nine months from here…"
+ },
+ {
+  "file": "c-8hf17p",
+  "speaker": "dad",
+  "text": "My swimmers have abs."
+ },
+ {
+  "file": "c-t1ngc4",
+  "speaker": "Rosie",
+  "text": "Abs? On something that size? Show off."
+ },
+ {
+  "file": "c-1n1ilia",
+  "speaker": "dad",
+  "text": "I read the manual too."
+ },
+ {
+  "file": "c-1oryvjq",
+  "speaker": "Rosie",
+  "text": "Stop it. Nobody has ever said anything hotter."
+ },
+ {
+  "file": "c-3f3gey",
+  "speaker": "dad",
+  "text": "A short sleep."
+ },
+ {
+  "file": "c-fmtyqo",
+  "speaker": "Rosie",
+  "text": "Oh no. Adorable and completely useless."
+ },
+ {
+  "file": "c-1uwb80v",
+  "speaker": "dad",
+  "text": "A tiny, terrifying surprise."
+ },
+ {
+  "file": "c-4ocuo4",
+  "speaker": "Rosie",
+  "text": "He’s done the reading. Marry me. Wait, too soon."
+ },
+ {
+  "file": "c-lgs90y",
+  "speaker": "dad",
+  "text": "Do you like long books?"
+ },
+ {
+  "file": "c-obf3t6",
+  "speaker": "Rosie",
+  "text": "I like long endings. Yours had better not be."
+ },
+ {
+  "file": "c-60e1jo",
+  "speaker": "dad",
+  "text": "Can I borrow you?"
+ },
+ {
+  "file": "c-1v3580q",
+  "speaker": "Rosie",
+  "text": "Two week loan. Late fees apply."
+ },
+ {
+  "file": "c-gkg8ab",
+  "speaker": "dad",
+  "text": "You look amazing."
+ },
+ {
+  "file": "c-lf8qsz",
+  "speaker": "Rosie",
+  "text": "Correct. Chapter four: flattery works."
+ },
+ {
+  "file": "c-c3m0cx",
+  "speaker": "dad",
+  "text": "Can I get the summary?"
+ },
+ {
+  "file": "c-1l5v3gb",
+  "speaker": "Rosie",
+  "text": "Summary: no sleep for eighteen years."
+ },
+ {
+  "file": "c-1m3ex2w",
+  "speaker": "dad",
+  "text": "The current pushed me!"
+ },
+ {
+  "file": "c-sbubm7",
+  "speaker": "Rosie",
+  "text": "Unreliable narrator. Classic."
+ },
+ {
+  "file": "c-3sf5te",
+  "speaker": "dad",
+  "text": "Can we edit that?"
+ },
+ {
+  "file": "c-1n2zt6q",
+  "speaker": "Rosie",
+  "text": "No. It’s gone to print."
+ },
+ {
+  "file": "c-vegx9p",
+  "speaker": "dad",
+  "text": "Hey. I practised this in a mirror."
+ },
+ {
+  "file": "c-n3nu40",
+  "speaker": "dad",
+  "text": "These abs took a year. Please look at them."
+ },
+ {
+  "file": "c-1tgqkwo",
+  "speaker": "dad",
+  "text": "I wrote you a poem. It only rhymes twice."
+ },
+ {
+  "file": "c-1lolnxn",
+  "speaker": "dad",
+  "text": "Hi. I calculated my chances. Let’s not discuss them."
+ },
+ {
+  "file": "c-1f5pqkk",
+  "speaker": "dad",
+  "text": "Destiny has delivered me. Also the bus."
+ },
+ {
+  "file": "c-12k4587",
+  "speaker": "dad",
+  "text": "Told you. Trust the tail."
+ },
+ {
+  "file": "c-b7vc2d",
+  "speaker": "dad",
+  "text": "I never doubted him. Much."
+ },
+ {
+  "file": "c-xyj3kq",
+  "speaker": "dad",
+  "text": "Is it too early to brag?"
+ },
+ {
+  "file": "c-cui8h1",
+  "speaker": "Zuri",
+  "text": "OOH! Leo finally walked over! Did it hurt when you fell for me?"
+ },
+ {
+  "file": "c-1qsw8cq",
+  "speaker": "Zuri",
+  "text": "OOH! Marcus finally walked over! Did it hurt when you fell for me?"
+ },
+ {
+  "file": "c-ikzfwx",
+  "speaker": "Zuri",
+  "text": "OOH! Diego finally walked over! Did it hurt when you fell for me?"
+ },
+ {
+  "file": "c-age6ck",
+  "speaker": "Zuri",
+  "text": "OOH! Kenji finally walked over! Did it hurt when you fell for me?"
+ },
+ {
+  "file": "c-qumcka",
+  "speaker": "Zuri",
+  "text": "OOH! Arman finally walked over! Did it hurt when you fell for me?"
+ },
+ {
+  "file": "c-19z9tdd",
+  "speaker": "Zuri",
+  "text": "Rate my outfit. CAREFULLY."
+ },
+ {
+  "file": "c-1ue0j08",
+  "speaker": "Zuri",
+  "text": "I already made a banner. It has glitter. You cannot lose!"
+ },
+ {
+  "file": "c-1wq645y",
+  "speaker": "Zuri",
+  "text": "My group chat is watching. ALL forty of them!"
+ },
+ {
+  "file": "c-siqswb",
+  "speaker": "Zuri",
+  "text": "GO get that egg, champ! LOUDLY!"
+ },
+ {
+  "file": "c-s57pkp",
+  "speaker": "Zuri",
+  "text": "SHUT. UP!"
+ },
+ {
+  "file": "c-1tj0lhq",
+  "speaker": "Zuri",
+  "text": "WE WON! WE ACTUALLY WON!"
+ },
+ {
+  "file": "c-r86vcv",
+  "speaker": "Zuri",
+  "text": "I’m screaming! I’m literally screaming!"
+ },
+ {
+  "file": "c-9pvo6l",
+  "speaker": "Zuri",
+  "text": "DRUMROLL PLEASE!"
+ },
+ {
+  "file": "c-ys1qy4",
+  "speaker": "Zuri",
+  "text": "GUESS WHO’S GOT NEWS!"
+ },
+ {
+  "file": "c-mlpsf",
+  "speaker": "Zuri",
+  "text": "My feet are balloons. Start rubbing!"
+ },
+ {
+  "file": "c-1axfz0v",
+  "speaker": "Zuri",
+  "text": "I’m having a gender reveal with a cannon!"
+ },
+ {
+  "file": "c-1pki8ja",
+  "speaker": "Zuri",
+  "text": "Nova?! I put YOUR face on the banner!"
+ },
+ {
+  "file": "c-3m9dwl",
+  "speaker": "Zuri",
+  "text": "Rico?! I put YOUR face on the banner!"
+ },
+ {
+  "file": "c-mtupbh",
+  "speaker": "Zuri",
+  "text": "Milo?! I put YOUR face on the banner!"
+ },
+ {
+  "file": "c-1emr6yi",
+  "speaker": "Zuri",
+  "text": "Blaze?! I put YOUR face on the banner!"
+ },
+ {
+  "file": "c-1x3nlmn",
+  "speaker": "Zuri",
+  "text": "The group chat is roasting you, Leo."
+ },
+ {
+  "file": "c-1bupy8y",
+  "speaker": "Zuri",
+  "text": "The group chat is roasting you, Marcus."
+ },
+ {
+  "file": "c-1nquixb",
+  "speaker": "Zuri",
+  "text": "The group chat is roasting you, Diego."
+ },
+ {
+  "file": "c-8jtoe6",
+  "speaker": "Zuri",
+  "text": "The group chat is roasting you, Kenji."
+ },
+ {
+  "file": "c-d1060s",
+  "speaker": "Zuri",
+  "text": "The group chat is roasting you, Arman."
+ },
+ {
+  "file": "c-oaibc",
+  "speaker": "Zuri",
+  "text": "One job! ONE!"
+ },
+ {
+  "file": "c-fy9gcf",
+  "speaker": "Zuri",
+  "text": "Get back in there, champ!"
+ },
+ {
+  "file": "c-11gldyj",
+  "speaker": "Zuri",
+  "text": "I’m keeping the glitter. Try again!"
+ },
+ {
+  "file": "c-1ggawhh",
+  "speaker": "Zuri",
+  "text": "Now… about nine months from here…"
+ },
+ {
+  "file": "c-efc9kj",
+  "speaker": "dad",
+  "text": "Only my ego."
+ },
+ {
+  "file": "c-150k4jb",
+  "speaker": "Zuri",
+  "text": "Good, it was too big anyway. I like you!"
+ },
+ {
+  "file": "c-d5zjon",
+  "speaker": "dad",
+  "text": "I didn’t fall. I swam."
+ },
+ {
+  "file": "c-tjoju",
+  "speaker": "Zuri",
+  "text": "SMOOTH! I’m stealing that!"
+ },
+ {
+  "file": "c-aftaxj",
+  "speaker": "dad",
+  "text": "Eleven out of ten."
+ },
+ {
+  "file": "c-k4gopl",
+  "speaker": "Zuri",
+  "text": "Correct! Your maths is terrible and I LOVE that!"
+ },
+ {
+  "file": "c-1fa2s9r",
+  "speaker": "dad",
+  "text": "My swimmer has no eyes."
+ },
+ {
+  "file": "c-1fmx0x4",
+  "speaker": "Zuri",
+  "text": "Excuses! Grow him some!"
+ },
+ {
+  "file": "c-7jzaxw",
+  "speaker": "dad",
+  "text": "No pressure then?"
+ },
+ {
+  "file": "c-h50dmp",
+  "speaker": "Zuri",
+  "text": "ALL the pressure, baby! I brought a drum!"
+ },
+ {
+  "file": "c-1ilhtk",
+  "speaker": "dad",
+  "text": "Will you cheer for me?"
+ },
+ {
+  "file": "c-1e3crfi",
+  "speaker": "Zuri",
+  "text": "I’ll cheer until the neighbours file a complaint!"
+ },
+ {
+  "file": "c-13tpn3i",
+  "speaker": "dad",
+  "text": "Is the cannon necessary?"
+ },
+ {
+  "file": "c-12av50g",
+  "speaker": "Zuri",
+  "text": "I bought TWO cannons!"
+ },
+ {
+  "file": "c-hpgzrl",
+  "speaker": "dad",
+  "text": "I’m so happy."
+ },
+ {
+  "file": "c-ayf258",
+  "speaker": "Zuri",
+  "text": "Cry about it! No, really, cry. I’m filming!"
+ },
+ {
+  "file": "c-1nddqc2",
+  "speaker": "dad",
+  "text": "I did my best."
+ },
+ {
+  "file": "c-p2ijul",
+  "speaker": "Zuri",
+  "text": "Your best needs a second opinion!"
+ },
+ {
+  "file": "c-p0crfu",
+  "speaker": "dad",
+  "text": "It was rigged."
+ },
+ {
+  "file": "c-1tsmfbs",
+  "speaker": "Zuri",
+  "text": "Rigged by WHO? The fallopian committee?"
+ },
+ {
+  "file": "c-ewtjsw",
+  "speaker": "Lani",
+  "text": "Hi, Leo. I brought snacks. Is flirting with mango legal?"
+ },
+ {
+  "file": "c-1s07zir",
+  "speaker": "Lani",
+  "text": "Hi, Marcus. I brought snacks. Is flirting with mango legal?"
+ },
+ {
+  "file": "c-let8z0",
+  "speaker": "Lani",
+  "text": "Hi, Diego. I brought snacks. Is flirting with mango legal?"
+ },
+ {
+  "file": "c-7zf8y5",
+  "speaker": "Lani",
+  "text": "Hi, Kenji. I brought snacks. Is flirting with mango legal?"
+ },
+ {
+  "file": "c-1jmga5n",
+  "speaker": "Lani",
+  "text": "Hi, Arman. I brought snacks. Is flirting with mango legal?"
+ },
+ {
+  "file": "c-1es8cfd",
+  "speaker": "Lani",
+  "text": "Serious question. Pineapple on pizza?"
+ },
+ {
+  "file": "c-6znlhn",
+  "speaker": "Lani",
+  "text": "I packed two hundred million napkins. Just in case."
+ },
+ {
+  "file": "c-1n480vx",
+  "speaker": "Lani",
+  "text": "Your competition looks like spilled rice. You got this."
+ },
+ {
+  "file": "c-12v77fa",
+  "speaker": "Lani",
+  "text": "Win and I cook. Lose and you wash up."
+ },
+ {
+  "file": "c-1xkfc3f",
+  "speaker": "Lani",
+  "text": "I dropped my samosa!"
+ },
+ {
+  "file": "c-1bzhqrc",
+  "speaker": "Lani",
+  "text": "Wait. Let me swallow first."
+ },
+ {
+  "file": "c-17hhbfh",
+  "speaker": "Lani",
+  "text": "This calls for dessert."
+ },
+ {
+  "file": "c-npre0e",
+  "speaker": "Lani",
+  "text": "So, I’ve been extra hungry lately."
+ },
+ {
+  "file": "c-gnsaf4",
+  "speaker": "Lani",
+  "text": "There’s a bun in the oven. Not a snack. Sadly."
+ },
+ {
+  "file": "c-1cgsk1q",
+  "speaker": "Lani",
+  "text": "I want pickles with peanut butter. Now."
+ },
+ {
+  "file": "c-11iatqj",
+  "speaker": "Lani",
+  "text": "I’m eating for two, and we both want your fries."
+ },
+ {
+  "file": "c-vtet5t",
+  "speaker": "Lani",
+  "text": "Nova won, and he didn’t even bring food."
+ },
+ {
+  "file": "c-agw44w",
+  "speaker": "Lani",
+  "text": "Rico won, and he didn’t even bring food."
+ },
+ {
+  "file": "c-lken7c",
+  "speaker": "Lani",
+  "text": "Milo won, and he didn’t even bring food."
+ },
+ {
+  "file": "c-4399jh",
+  "speaker": "Lani",
+  "text": "Blaze won, and he didn’t even bring food."
+ },
+ {
+  "file": "c-7u8vgt",
+  "speaker": "Lani",
+  "text": "I’m stress eating, Leo. This is your fault."
+ },
+ {
+  "file": "c-2wb8fu",
+  "speaker": "Lani",
+  "text": "I’m stress eating, Marcus. This is your fault."
+ },
+ {
+  "file": "c-m2mdr1",
+  "speaker": "Lani",
+  "text": "I’m stress eating, Diego. This is your fault."
+ },
+ {
+  "file": "c-1x41br0",
+  "speaker": "Lani",
+  "text": "I’m stress eating, Kenji. This is your fault."
+ },
+ {
+  "file": "c-17cl4y2",
+  "speaker": "Lani",
+  "text": "I’m stress eating, Arman. This is your fault."
+ },
+ {
+  "file": "c-1u4ysmd",
+  "speaker": "Lani",
+  "text": "That was half baked."
+ },
+ {
+  "file": "c-1ycf25c",
+  "speaker": "Lani",
+  "text": "The sink is full. Then try again."
+ },
+ {
+  "file": "c-b6kf43",
+  "speaker": "Lani",
+  "text": "Eat something and come back."
+ },
+ {
+  "file": "c-1agjxkb",
+  "speaker": "Lani",
+  "text": "Now… about nine months from here…"
+ },
+ {
+  "file": "c-3wp4u3",
+  "speaker": "dad",
+  "text": "Only if you share."
+ },
+ {
+  "file": "c-wlncv0",
+  "speaker": "Lani",
+  "text": "Half a mango. That’s basically marriage."
+ },
+ {
+  "file": "c-1lglpmm",
+  "speaker": "dad",
+  "text": "I’m more of an ATP guy."
+ },
+ {
+  "file": "c-wi5xbd",
+  "speaker": "Lani",
+  "text": "A man with a diet. How mysterious."
+ },
+ {
+  "file": "c-vqp79r",
+  "speaker": "dad",
+  "text": "Always."
+ },
+ {
+  "file": "c-x6tcka",
+  "speaker": "Lani",
+  "text": "I can’t raise a child with a maniac. Yes I can."
+ },
+ {
+  "file": "c-49xbs2",
+  "speaker": "dad",
+  "text": "Never."
+ },
+ {
+  "file": "c-17m4my5",
+  "speaker": "Lani",
+  "text": "Then I get your slice and you get my opinions."
+ },
+ {
+  "file": "c-eyyd4b",
+  "speaker": "dad",
+  "text": "What if I win?"
+ },
+ {
+  "file": "c-1ejv707",
+  "speaker": "Lani",
+  "text": "I make my grandma’s stew. She will judge you."
+ },
+ {
+  "file": "c-14hfimg",
+  "speaker": "dad",
+  "text": "What if I’m slow?"
+ },
+ {
+  "file": "c-f2wfq9",
+  "speaker": "Lani",
+  "text": "Slow cooking is fine. Slow swimming is not."
+ },
+ {
+  "file": "c-1ak2l12",
+  "speaker": "dad",
+  "text": "I’ll cook for you."
+ },
+ {
+  "file": "c-3eczxo",
+  "speaker": "Lani",
+  "text": "You burnt water once. But sweet."
+ },
+ {
+  "file": "c-1g8h2we",
+  "speaker": "dad",
+  "text": "Want a snack?"
+ },
+ {
+  "file": "c-zhii6j",
+  "speaker": "Lani",
+  "text": "Want? I want six."
+ },
+ {
+  "file": "c-1onidai",
+  "speaker": "dad",
+  "text": "I skipped breakfast."
+ },
+ {
+  "file": "c-1ffdq1j",
+  "speaker": "Lani",
+  "text": "THAT is the first good excuse."
+ },
+ {
+  "file": "c-u6xs1n",
+  "speaker": "dad",
+  "text": "I got lost."
+ },
+ {
+  "file": "c-1qlozxr",
+  "speaker": "Lani",
+  "text": "In a tube? It’s one road."
+ },
+ {
+  "file": "c-7awdo3",
+  "speaker": "Mina",
+  "text": "You’ve been staring, Leo. Is that your best move?"
+ },
+ {
+  "file": "c-p5mxrq",
+  "speaker": "Mina",
+  "text": "You’ve been staring, Marcus. Is that your best move?"
+ },
+ {
+  "file": "c-1j5wm9n",
+  "speaker": "Mina",
+  "text": "You’ve been staring, Diego. Is that your best move?"
+ },
+ {
+  "file": "c-10o0o76",
+  "speaker": "Mina",
+  "text": "You’ve been staring, Kenji. Is that your best move?"
+ },
+ {
+  "file": "c-y53hyo",
+  "speaker": "Mina",
+  "text": "You’ve been staring, Arman. Is that your best move?"
+ },
+ {
+  "file": "c-emt8qq",
+  "speaker": "Mina",
+  "text": "What’s your five year plan?"
+ },
+ {
+  "file": "c-1qrkcnl",
+  "speaker": "Mina",
+  "text": "I give you a two percent chance. I’m being generous."
+ },
+ {
+  "file": "c-v60zcx",
+  "speaker": "Mina",
+  "text": "I audited your swimmers. Concerning."
+ },
+ {
+  "file": "c-8zotoj",
+  "speaker": "Mina",
+  "text": "Impress me. I’m timing you."
+ },
+ {
+  "file": "c-17jmgup",
+  "speaker": "Mina",
+  "text": "Recount. I demand a recount."
+ },
+ {
+  "file": "c-19ofoaz",
+  "speaker": "Mina",
+  "text": "Statistically, that was impossible."
+ },
+ {
+  "file": "c-13aowur",
+  "speaker": "Mina",
+  "text": "Fine. I’m mildly impressed. Don’t tell anyone."
+ },
+ {
+  "file": "c-gd2f55",
+  "speaker": "Mina",
+  "text": "I have a quarterly report for you."
+ },
+ {
+  "file": "c-xsvslj",
+  "speaker": "Mina",
+  "text": "Your investment has matured. In my belly."
+ },
+ {
+  "file": "c-qppqx8",
+  "speaker": "Mina",
+  "text": "The spreadsheet now has a nappy column."
+ },
+ {
+  "file": "c-1g40n5t",
+  "speaker": "Mina",
+  "text": "You owe me nine months of back massages, itemised."
+ },
+ {
+  "file": "c-1yvzl7q",
+  "speaker": "Mina",
+  "text": "I’ve seen faster loading screens."
+ },
+ {
+  "file": "c-1so2o81",
+  "speaker": "Mina",
+  "text": "Nova beat you. I had him at one percent."
+ },
+ {
+  "file": "c-1srif14",
+  "speaker": "Mina",
+  "text": "Rico beat you. I had him at one percent."
+ },
+ {
+  "file": "c-5o250g",
+  "speaker": "Mina",
+  "text": "Milo beat you. I had him at one percent."
+ },
+ {
+  "file": "c-1p69i3r",
+  "speaker": "Mina",
+  "text": "Blaze beat you. I had him at one percent."
+ },
+ {
+  "file": "c-94a1vo",
+  "speaker": "Mina",
+  "text": "Leo, you are a rounding error."
+ },
+ {
+  "file": "c-1h3tdv",
+  "speaker": "Mina",
+  "text": "Marcus, you are a rounding error."
+ },
+ {
+  "file": "c-nv9t9k",
+  "speaker": "Mina",
+  "text": "Diego, you are a rounding error."
+ },
+ {
+  "file": "c-2h5sod",
+  "speaker": "Mina",
+  "text": "Kenji, you are a rounding error."
+ },
+ {
+  "file": "c-ugjqnn",
+  "speaker": "Mina",
+  "text": "Arman, you are a rounding error."
+ },
+ {
+  "file": "c-1ha1vab",
+  "speaker": "Mina",
+  "text": "Appeal denied. Fine, one more."
+ },
+ {
+  "file": "c-qc4eod",
+  "speaker": "Mina",
+  "text": "Improve your numbers and come back."
+ },
+ {
+  "file": "c-1cqor72",
+  "speaker": "Mina",
+  "text": "Now… about nine months from here…"
+ },
+ {
+  "file": "c-1yuh01e",
+  "speaker": "dad",
+  "text": "It’s my only move."
+ },
+ {
+  "file": "c-emm91y",
+  "speaker": "Mina",
+  "text": "Honest. Annoyingly cute."
+ },
+ {
+  "file": "c-yw2zjm",
+  "speaker": "dad",
+  "text": "No, I made a spreadsheet."
+ },
+ {
+  "file": "c-m2hvnx",
+  "speaker": "Mina",
+  "text": "A spreadsheet? Go on, I’m listening."
+ },
+ {
+  "file": "c-ghhhk5",
+  "speaker": "dad",
+  "text": "Survive the next three minutes."
+ },
+ {
+  "file": "c-bn7fuc",
+  "speaker": "Mina",
+  "text": "Finally. A realistic man."
+ },
+ {
+  "file": "c-yrdjsv",
+  "speaker": "dad",
+  "text": "A house, a dog, a family."
+ },
+ {
+  "file": "c-uqwqca",
+  "speaker": "Mina",
+  "text": "Your family doesn’t even have legs yet."
+ },
+ {
+  "file": "c-v9o9rm",
+  "speaker": "dad",
+  "text": "Give me a chance."
+ },
+ {
+  "file": "c-xo5zhv",
+  "speaker": "Mina",
+  "text": "You get one. Well, two hundred million."
+ },
+ {
+  "file": "c-1kjuubx",
+  "speaker": "dad",
+  "text": "You’ll be impressed."
+ },
+ {
+  "file": "c-83kw2t",
+  "speaker": "Mina",
+  "text": "Put that in writing. Sign it."
+ },
+ {
+  "file": "c-15j84bq",
+  "speaker": "dad",
+  "text": "Are you happy?"
+ },
+ {
+  "file": "c-ba3pv9",
+  "speaker": "Mina",
+  "text": "I’m smiling internally. Very far internally."
+ },
+ {
+  "file": "c-25p1k7",
+  "speaker": "dad",
+  "text": "Is there a discount?"
+ },
+ {
+  "file": "c-1qca6kr",
+  "speaker": "Mina",
+  "text": "On a baby? No refunds, no coupons."
+ },
+ {
+  "file": "c-ygnvlc",
+  "speaker": "dad",
+  "text": "Bad luck."
+ },
+ {
+  "file": "c-1x3oa0j",
+  "speaker": "Mina",
+  "text": "Luck is not a column in my sheet."
+ },
+ {
+  "file": "c-mb31bd",
+  "speaker": "dad",
+  "text": "Give me another try."
+ },
+ {
+  "file": "c-zy5f2j",
+  "speaker": "Mina",
+  "text": "Submit a form. In triplicate."
+ },
+ {
+  "file": "c-1cgvsfe",
+  "speaker": "Nadia",
+  "text": "I knew you’d come over, Leo. They always do."
+ },
+ {
+  "file": "c-1di8hs5",
+  "speaker": "Nadia",
+  "text": "I knew you’d come over, Marcus. They always do."
+ },
+ {
+  "file": "c-1l2028e",
+  "speaker": "Nadia",
+  "text": "I knew you’d come over, Diego. They always do."
+ },
+ {
+  "file": "c-abe9k3",
+  "speaker": "Nadia",
+  "text": "I knew you’d come over, Kenji. They always do."
+ },
+ {
+  "file": "c-1v12d1p",
+  "speaker": "Nadia",
+  "text": "I knew you’d come over, Arman. They always do."
+ },
+ {
+  "file": "c-1yv4fqa",
+  "speaker": "Nadia",
+  "text": "Tell me your darkest secret."
+ },
+ {
+  "file": "c-1sdkiiu",
+  "speaker": "Nadia",
+  "text": "The stars say you’ll win. The stars also say buy milk."
+ },
+ {
+  "file": "c-15rnebc",
+  "speaker": "Nadia",
+  "text": "I have seen your future. It was mostly wiggling."
+ },
+ {
+  "file": "c-1t4dfsi",
+  "speaker": "Nadia",
+  "text": "Win, and we’ll talk baby names."
+ },
+ {
+  "file": "c-13eh8gy",
+  "speaker": "Nadia",
+  "text": "As I foresaw. Mostly."
+ },
+ {
+  "file": "c-1icc4ry",
+  "speaker": "Nadia",
+  "text": "The prophecy. It was about YOU?"
+ },
+ {
+  "file": "c-1gzpw0u",
+  "speaker": "Nadia",
+  "text": "Even I am surprised. That never happens."
+ },
+ {
+  "file": "c-1lgg65d",
+  "speaker": "Nadia",
+  "text": "Something stirs within the prophecy."
+ },
+ {
+  "file": "c-anycj",
+  "speaker": "Nadia",
+  "text": "The moon told me. So did the test."
+ },
+ {
+  "file": "c-iotzpr",
+  "speaker": "Nadia",
+  "text": "You won. Now survive the cravings."
+ },
+ {
+  "file": "c-1fks7vr",
+  "speaker": "Nadia",
+  "text": "The child will be wise. Despite you."
+ },
+ {
+  "file": "c-1a5o00z",
+  "speaker": "Nadia",
+  "text": "Nova. The stars did warn me."
+ },
+ {
+  "file": "c-147tziq",
+  "speaker": "Nadia",
+  "text": "Rico. The stars did warn me."
+ },
+ {
+  "file": "c-14px06y",
+  "speaker": "Nadia",
+  "text": "Milo. The stars did warn me."
+ },
+ {
+  "file": "c-1a0dc3h",
+  "speaker": "Nadia",
+  "text": "Blaze. The stars did warn me."
+ },
+ {
+  "file": "c-8jhazv",
+  "speaker": "Nadia",
+  "text": "Your champion stopped to sightsee. Fascinating."
+ },
+ {
+  "file": "c-apqhdu",
+  "speaker": "Nadia",
+  "text": "I foresaw this, Leo. I was hoping I was wrong."
+ },
+ {
+  "file": "c-aprzbx",
+  "speaker": "Nadia",
+  "text": "I foresaw this, Marcus. I was hoping I was wrong."
+ },
+ {
+  "file": "c-zeck2m",
+  "speaker": "Nadia",
+  "text": "I foresaw this, Diego. I was hoping I was wrong."
+ },
+ {
+  "file": "c-1fnnzzb",
+  "speaker": "Nadia",
+  "text": "I foresaw this, Kenji. I was hoping I was wrong."
+ },
+ {
+  "file": "c-fqltth",
+  "speaker": "Nadia",
+  "text": "I foresaw this, Arman. I was hoping I was wrong."
+ },
+ {
+  "file": "c-14iects",
+  "speaker": "Nadia",
+  "text": "We will meet again. In about five minutes."
+ },
+ {
+  "file": "c-mfexnb",
+  "speaker": "Nadia",
+  "text": "The cards say: retry."
+ },
+ {
+  "file": "c-suz6l2",
+  "speaker": "Nadia",
+  "text": "Now… about nine months from here…"
+ },
+ {
+  "file": "c-1yq0546",
+  "speaker": "dad",
+  "text": "Not like me."
+ },
+ {
+  "file": "c-1vvtiep",
+  "speaker": "Nadia",
+  "text": "Bold. I’ll allow it."
+ },
+ {
+  "file": "c-1rhssb6",
+  "speaker": "dad",
+  "text": "Do they always get this far?"
+ },
+ {
+  "file": "c-rxj3i3",
+  "speaker": "Nadia",
+  "text": "As far as conversation? Almost never."
+ },
+ {
+  "file": "c-1qxypfl",
+  "speaker": "dad",
+  "text": "My swimmer can’t swim."
+ },
+ {
+  "file": "c-qt9nuv",
+  "speaker": "Nadia",
+  "text": "Adorable. We are all doomed."
+ },
+ {
+  "file": "c-h8rbwa",
+  "speaker": "dad",
+  "text": "I cried at a toaster advert."
+ },
+ {
+  "file": "c-f3h9x5",
+  "speaker": "Nadia",
+  "text": "Come closer. That was beautiful."
+ },
+ {
+  "file": "c-1wp8nzy",
+  "speaker": "dad",
+  "text": "What do you see?"
+ },
+ {
+  "file": "c-10rbtgd",
+  "speaker": "Nadia",
+  "text": "A man. A tube. Poor decisions."
+ },
+ {
+  "file": "c-1a6khbw",
+  "speaker": "dad",
+  "text": "Are you a witch?"
+ },
+ {
+  "file": "c-bn1y1d",
+  "speaker": "Nadia",
+  "text": "Only on weekends."
+ },
+ {
+  "file": "c-110u8ws",
+  "speaker": "dad",
+  "text": "Did you know?"
+ },
+ {
+  "file": "c-gz7n11",
+  "speaker": "Nadia",
+  "text": "I knit the booties in March."
+ },
+ {
+  "file": "c-xe15r4",
+  "speaker": "dad",
+  "text": "What’s his name?"
+ },
+ {
+  "file": "c-1josnfx",
+  "speaker": "Nadia",
+  "text": "It will come to me in a dream. Probably Gary."
+ },
+ {
+  "file": "c-147lh54",
+  "speaker": "dad",
+  "text": "The universe did it."
+ },
+ {
+  "file": "c-1wcuihz",
+  "speaker": "Nadia",
+  "text": "Do not blame my coworker."
+ },
+ {
+  "file": "c-1wuc953",
+  "speaker": "dad",
+  "text": "Read my future again."
+ },
+ {
+  "file": "c-synql8",
+  "speaker": "Nadia",
+  "text": "It says: practise."
+ }
+]

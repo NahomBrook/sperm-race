@@ -20,3 +20,16 @@ for n, (name, line) in enumerate(jobs):
     sf.write('/tmp/line.wav', audio * 0.95, rate)
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', '/tmp/line.wav', '-ac', '1', '-b:a', '64k', out], check=True)
 print('done', len(jobs))
+
+# Comic lines, one voice per character.
+import json
+CAST = {'Rosie': 'bf_emma', 'Zuri': 'af_bella', 'Lani': 'af_heart', 'Mina': 'af_sky', 'Nadia': 'bf_isabella', 'dad': 'am_michael'}
+for item in json.load(open('tools/manifest.json', encoding='utf8')):
+    out = f"public/voice/{item['file']}.mp3"
+    if os.path.exists(out) or item['speaker'] not in CAST:
+        continue
+    text = re.sub(r'\b[A-Z]{2,}\b', lambda m: m[0].lower(), item['text'].replace('’', "'").replace('ATP', 'A T P'))
+    audio, rate = tts.create(text, voice=CAST[item['speaker']], speed=1.05, lang='en-us')
+    sf.write('/tmp/line.wav', np.tanh(audio / (np.abs(audio).max() + 1e-6) * 1.8) * 0.95, rate)
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', '/tmp/line.wav', '-ac', '1', '-b:a', '48k', out], check=True)
+print('comic done')
